@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster</title>
+    <link rel="stylesheet" href="./quiz.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <a href="quiz.html" class="logo-link">
+    <img src="IMAGES/logo-removebg-preview.png" alt="" class="logo">
+  </a>
+<!-- HAMBURGER BUTTON -->
+<button class="hamburger-btn" id="hamburgerBtn">
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+<!-- SIDEBAR OVERLAY -->
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <span class="sidebar-logo">Quiz<span class="sidebar-logo-accent">Master</span></span>
+        <button class="sidebar-close" id="sidebarClose">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+    <nav class="sidebar-nav">
+        <button class="sidebar-link active-link" id="navHome">
+            <i class="fa-solid fa-house"></i> Home
+        </button>
+        <button class="sidebar-link" id="navLeaderboard">
+            <i class="fa-solid fa-trophy"></i> Leaderboard
+        </button>
+    </nav>
+</div>
+  <section>
+                <!-- WELCOME -->
+    <div class="welcome-screen welcome">
+      <h1 class="welcome-text">Welcome To QuizMaster!</h1>
+      <p class="welcome-p">Test your knowledge in different categories and beat the timer.</p>
+      <button class="start begin">Get Started <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+    </div>
+                <!-- CATEGORY -->
+    <div class="category-screen category disappear">
+      <h1 class="category-text">Select a Category</h1>
+      <div class="card-container">
+          <div class="card" data-card-id="Javascript">
+            <h2>Javascript</h2>
+            <p>Test your knowledge important js concepts!</p>
+          </div>
+          <div class="card" data-card-id="Python">
+            <h2>Python</h2>
+            <p>Discover your weakness on tricky python concepts</p>
+          </div>
+          <div class="card" data-card-id="Science & Nature">
+            <h2>Science & Nature</h2>
+            <p>Realize how well you know how things work around you.</p>
+          </div>
+          <div class="card" data-card-id="History">
+            <h2>History</h2>
+            <p>Test your knowledge on historical occurences.</p>
+          </div>
+          <div class="card" data-card-id="Tech & Gadgets">
+            <h2>Technology & Gadgets</h2>
+            <p>Discover how well you know gadgets.</p>
+          </div>
+          <div class="card" data-card-id="Sports">
+            <h2>Sports</h2>
+            <p>Love sports? this is for you!</p>
+          </div>
+          <div class="card" data-card-id="Music">
+            <h2>Music</h2>
+            <p>Therapy itself, but do you actually know it?</p>
+          </div>
+          <div class="card" data-card-id="General Knowledge">
+            <h2>General Knowledge</h2>
+            <p>Discover things you won't expect but need to know</p>
+          </div>
+          <div class="card" data-card-id="Physics">
+            <h2>Physics</h2>
+            <p>Test your knowledge on interesting physics concepts.</p>
+          </div>
+          <div class="card" data-card-id="Chemistry">
+            <h2>Chemistry</h2>
+            <p>Discover how well you know the chemistry of the world itself!</p>
+          </div>
+          <div class="card" data-card-id="Psychology">
+            <h2>Psychology</h2>
+            <p>Think you are critical and smart? Let's find out!</p>
+          </div>
+          <div class="card"  data-card-id="Bible">
+            <h2>Bible</h2>
+            <p>Test your knowledge of the bible.</p>
+          </div>
+          <div class="card"  data-card-id="Maths">
+            <h2>MTH</h2>
+            <p>Mathematicians, gather here!</p>
+          </div>
+          <div class="card"  data-card-id="Movies & TV">
+            <h2>Movies & TV</h2>
+            <p>Think you have watched enough movies? Let's find out.</p>
+          </div>
+          <div class="card"  data-card-id="Geography">
+            <h2>Geography</h2>
+            <p>Discover how much you know about the world.</p>
+          </div>
+          <div class="card"  data-card-id="Food & Cuisine">
+            <h2>Food & Cuisine</h2>
+            <p>Test your knowledge of foods, flavors, and cuisines.</p>
+          </div>
+          <div class="card"  data-card-id="Riddles">
+            <h2>Riddles</h2>
+            <p>Think carefully… these riddles will test your mind.</p>
+          </div>
+          <div class="card"  data-card-id="Mythology">
+            <h2>Mythology</h2>
+            <p>How well do you know the legends of ancient civilizations?</p>
+          </div>
+          <div class="card"  data-card-id="Anime & Manga">
+            <h2>Anime & Manga</h2>
+            <p>Challenge your anime and manga knowledge.</p>
+          </div>
+          <div class="card"  data-card-id="Real or Cap">
+            <h2>Real or Cap?</h2>
+            <p>Sounds fake… but is it? Decide if it's real or cap.</p>
+          </div>
+          <div class="card"  data-card-id="Did You Know">
+            <h2>Wait… What?!</h2>
+            <p>Did you know? Discover surprising facts you probably never heard before.</p>
+          </div>
+
+      </div>
+      <div class="button-div">
+        <button class="return1">Return</button>
+        <button class="next1 disabled">Next</button>
+      </div>
+      
+    </div>
+                 <!-- SETTINGS -->
+
+      <div class="settings1 disappear">
+        <h2 class="settings-text">Select number of questions.</h2>
+        <div class="button-div2">
+        <button class="qbtn" data-question-id='10'>10</button>
+        <button class="qbtn" data-question-id='15'>15</button>
+        <button class="qbtn" data-question-id='20'>20</button>
+        </div>
+        <div class="button-div3">
+          <button class="return2">Return</button>
+          <button class="next2">Next</button>
+      </div>
+      </div>
+      <div class="settings2 disappear">
+        <h2 class="timeh settings-text">Pick time.</h2>
+        <div class="button-div2">
+            <button class="qbtn2" data-time-id='3'>3</button>
+            <button class="qbtn2" data-time-id='7'>7</button>
+            <button class="qbtn2" data-time-id='11'>11</button>
+        </div>
+        <div class="final-btn-div">
+          <button class="last-return return3">Return</button>
+          <button class="start-quiz quiz">Start Quiz</button>
+        </div>
+        
+      </div>
+
+                  <!-- QUIZ SCREEN -->
+
+    <!-- QUIZ SCREEN -->
+<div class="quiz-screen disappear">
+    
+    <!-- TOP BAR -->
+    <div class="quiz-topbar">
+        <span class="quiz-category">Javascript</span>
+        <div class="quiz-timer">
+            <svg viewBox="0 0 100 100" class="timer-svg">
+                <circle cx="50" cy="50" r="42" class="timer-track"/>
+                <circle cx="50" cy="50" r="42" class="timer-fill"/>
+            </svg>
+            <span class="timer-number">30</span>
+        </div>
+        <span class="quiz-progress">Question 1 of 10</span>
+    </div>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-bar-track">
+        <div class="progress-bar-fill" style="width: 10%;"></div>
+    </div>
+
+    <!-- QUESTION CARD -->
+    <div class="question">
+      <div class="question-card">
+          <p class="question-label">Question 1</p>
+          <h2 class="question-text">Which of the following is NOT a JavaScript data type?</h2>
+      </div>
+
+      <!-- ANSWER OPTIONS -->
+      <div class="answers-grid">
+          <button class="answer-btn answer-btn1" data-answer-id = 'string'>String</button>
+          <button class="answer-btn answer-btn2" data-answer-id="boolean">Boolean</button>
+          <button class="answer-btn answer-btn3" data-answer-id="float">Float</button>
+          <button class="answer-btn answer-btn4" data-answer-id="undefined">Undefined</button>
+      </div>
+
+      <!-- BOTTOM BAR -->
+      <div class="quiz-bottom">
+          <button class="skip-btn">Back <i class="fa-solid fa-arrow-left"></i></button>
+          <button class="submit-btn">Submit <i class="fa-solid fa-flag-checkered"></i></button>
+          <button class="next-question-btn">Next<i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+
+</div>
+    <!-- RESULTS SCREEN -->
+<div class="results-screen disappear">
+    <div class="results-card">
+        <h2 class="results-title">Quiz Completed!</h2>
+        <p class="results-score">You scored <span class="score-fraction"></span></p>
+        <p class="results-percentage"></p>
+        <p class="results-feedback">Excellent!</p>
+        <p class="results-highscore"></p>
+        <div class="results-buttons">
+            <button class="retake-btn">Retake</button>
+            <button class="new-quiz-btn">New Quiz</button> 
+            <button class="review-btn">Review</button>
+        </div>
+    </div>
+</div>
+<!-- LEADERBOARD SCREEN -->
+<div class="leaderboard-screen disappear">
+    <div class="leaderboard-container">
+        <h1 class="leaderboard-title"><i class="fa-solid fa-trophy"></i> Leaderboard</h1>
+        <p class="leaderboard-subtitle">Your personal best scores across all categories</p>
+        <div class="leaderboard-table-wrapper">
+            <table class="leaderboard-table">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Questions</th>
+                        <th>Best Score</th>
+                        <th>Percentage</th>
+                    </tr>
+                </thead>
+                <tbody id="leaderboardBody">
+                </tbody>
+            </table>
+            <p class="leaderboard-empty" id="leaderboardEmpty">No scores yet — complete a quiz to see your best scores here!</p>
+        </div>
+    </div>
+</div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="footer-logo-text">Quiz<span class="footer-logo-accent">Master</span></span>
+      <p class="footer-tagline">Test your mind. Beat the clock.</p>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-meta">
+      <span class="footer-version">v1.0</span>
+      <span class="footer-dot">·</span>
+      <span>© 2026 Skolade</span>
+      <span class="footer-dot">·</span>
+      <span>All rights reserved</span>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://x.com/sko_lade" class="footer-icon">
+        <i class="fa-brands fa-square-x-twitter"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+<script type="module" src="Javascript/quizpage.js"></script>
+</body>
+</html>
